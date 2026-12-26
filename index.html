@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1015">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ascent">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' blob:">
+<title>Ascent</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="gate.css">
+<link rel="preload" as="image" href="assets/summit.webp">
+<script defer src="gate.js"></script>
+</head>
+<body class="locked">
+<main id="gate">
+<div class="scene"><div class="sparkles"></div></div>
+<form id="unlock">
+<div class="gate-pre"><img alt="" src="assets/icon-180.png"></div>
+<h1>Ascent</h1>
+<p>Five daily quests. One day at a time.</p>
+<label for="pass">Adventure key</label>
+<div class="secret"><input id="pass" type="password" autocapitalize="none" spellcheck="false" autocomplete="current-password" required placeholder="Enter your key"><button type="button" id="see" aria-label="Show key"><svg width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8"><path d="M2 12Q12 -4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+<label class="stay"><input id="remember" type="checkbox">Stay unlocked on this device</label>
+<button id="enter">Unlock journey <span>→</span></button>
+<div id="message" role="alert"></div>
+<div id="foot">Your key and progress stay on this device.</div>
+</form></main>
+</body></html>

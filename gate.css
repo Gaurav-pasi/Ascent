@@ -1,0 +1,36 @@
+@font-face{font-family:Outfit;src:url(assets/outfit-latin-wght-normal.woff2);font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+html{background:#0b1015;color-scheme:dark}
+body.locked{margin:0;font:16px/1.45 Outfit,system-ui,sans-serif;color:#fff9ee;background:#0b1015}
+.locked input,.locked button{font:inherit;color:inherit;border:0;background:none}
+.locked button{cursor:pointer}
+#gate{min-height:100vh;min-height:100svh;position:relative;display:flex;flex-direction:column;align-items:center;isolation:isolate;padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+.scene{position:absolute;top:0;left:0;right:0;height:54%;background:linear-gradient(180deg,#11132733,transparent 25%,transparent 54%,#0b1015 99%),url(assets/summit.webp) 72% center/cover;z-index:-1}
+.sparkles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.sparkles:before,.sparkles:after{content:"";position:absolute;left:12%;top:7%;width:3px;height:3px;background:#fff4ad;box-shadow:65px 13px #ffdc92,256px 20px #ffeebb,130px 184px #fdb34d,226px 180px white,97px 119px #fff6ec,340px 83px #fff1c9,18px 151px #ffb762;animation:spark 5s ease-in-out infinite}
+.sparkles:after{animation-delay:-2.5s;top:14%;left:28%}
+@keyframes spark{0%,100%{opacity:.12;transform:translateY(0)}50%{opacity:1;transform:translateY(-10px)}}
+#unlock{margin-top:max(228px,36svh);width:min(100% - 48px,390px);text-align:center;text-shadow:0 2px 8px #0b1015}
+.gate-pre img{width:54px;height:54px;border-radius:17px;box-shadow:0 3px 24px #090d1580;border:1px solid #ffffff42}
+#unlock h1{font:650 clamp(31px,9vw,41px)/1.1 Outfit,system-ui,sans-serif;letter-spacing:-1.4px;margin:12px 0 9px}
+#unlock strong{font-weight:650;color:#ff9956}
+#unlock p{font-size:15px;color:#cad2d8;margin:10px 0 24px}
+#unlock label{text-align:left;display:flex;font-weight:550;font-size:14px;align-items:center;gap:10px}
+.secret{display:flex;height:56px;border-radius:14px;margin-top:8px;background:#181e24;border:1px solid #343e47}
+.secret:focus-within{border-color:#ffd27b}
+#pass{padding:0 0 0 16px;flex:1;min-width:0;outline:none;font-size:16px}
+#see{width:54px;color:#b6b9d5;display:grid;place-items:center}
+#see.active{color:#ff9555}
+#unlock .stay{min-height:55px;color:#cad2d8;font-weight:400}
+#remember{width:19px;height:19px;margin:0;accent-color:#ff9555}
+#enter{background:#ff8c47;color:#21140d;width:100%;height:54px;font-weight:750;border-radius:14px;box-shadow:inset 0 1px #ffb180,0 8px 34px #ff75191c;font-size:18px}
+#enter span{margin-left:9px}
+#enter:active{transform:translateY(2px)}
+#message{color:#ff989e;margin-top:16px;font-size:14px}
+#foot{font-size:13px;color:#9daab6;margin:16px auto}
+@media(min-width:750px){#gate{display:grid;grid-template-columns:54% 46%;padding-bottom:0}.scene{inset:0 46% 0 0;height:100%;background:linear-gradient(90deg,transparent 80%,#0b1015),url(assets/summit.webp) 70% center/cover}#unlock{grid-column:2;justify-self:center;margin:0;padding-block:42px}}
+@media(prefers-reduced-motion:reduce){.sparkles:before,.sparkles:after{animation:none}}
+#unlock h1{font-size:56px;font-weight:600;letter-spacing:-2.2px}
+#unlock{margin-top:max(196px,34svh)}
+#unlock p{margin:7px 0 19px}
+@media(min-width:750px){#unlock{margin:0}}
